@@ -13,9 +13,9 @@ For a quick summary of my research trajectory, see [here](../assets/pdf/cliff_re
 
 <hr class="mt-3">
 
-I'm finishing up my work at the [Johns Hopkins University Applied Physics Laboratory](https://www.jhuapl.edu/), across quantum-inspired algorithms (tensor networks) and machine learning for scaling holographic quantum circuits. Specifically, I'm developing techniques to address scalability in quantum computing. 
+I'm finishing up my work at the [Johns Hopkins University Applied Physics Laboratory](https://www.jhuapl.edu/), across quantum-inspired algorithms (tensor networks) and machine learning for scaling holographic quantum circuits. Specifically, I'm developing techniques to address scalability in quantum computing.
 
-At UIUC, I have also begun mentoring students in the [Bezryadin research group](https://research.physics.illinois.edu/bezryadin/) on projects that extend my previous papers.
+At UIUC, I have also begun mentoring students in the [Bezryadin research group](https://research.physics.illinois.edu/bezryadin/) on projects that extend my previous papers. I'm also working on a first-author paper proposing a quantum transduction protocol via photon-vortex interactions. 
 
 ### <strong>previously </strong>
 
@@ -33,7 +33,7 @@ I then began my summer research internship at the [Johns Hopkins University Appl
 
 In my junior year, I investigated hardware applications of nanowires. I published a [third paper (first-author)](https://arxiv.org/pdf/2603.17214) laying the theoretical foundations for of the first-ever nanowire transmon qubit. This solved **a 20 year problem** in the nanowire community. We also **filed for a patent** on this concept. As well, the diode prediction I made in my 2nd paper was **experimentally confirmed** in a [fourth paper (2nd-author)](https://arxiv.org/abs/2606.14051). In parallel, I continued working at APL, where I was figuring out how to efficiently scale holographic quantum circuits towards classically intractable regimes.
 
-I then entered my 2nd summer research internship at the [Johns Hopkins University Applied Physics Laboratory](https://www.jhuapl.edu/), working on three projects. Firstly, I designed and benchmarked a **hybrid machine learning architecture** used to scale up holographic quantum circuits. A **fifth paper (first-author)** will be released soon on this. Secondly, I developed a **Matrix Product State-based solver** for non-linear diffusion-advection partial differential equations. I solved several important tensor network problems and showed a **classical scaling advantage in time and memory** with this framework. I am preparing a **sixth paper (first-author)** on this work. Thirdly, I wrote and validated a semi-classical cold atom model for **non-inertial state estimation**. An **internal memo (first-author)** will be distributed to APL staff. 
+I then entered my 2nd summer research internship at the [Johns Hopkins University Applied Physics Laboratory](https://www.jhuapl.edu/), working on three projects. Firstly, I designed and benchmarked a **hybrid machine learning architecture** used to scale up holographic quantum circuits, resulting in a [fifth paper (first-author)](https://arxiv.org/abs/2611.31867). Secondly, I developed a **Matrix Product State-based solver** for non-linear diffusion-advection partial differential equations. I solved several important tensor network problems and showed a **classical scaling advantage in time and memory** with this framework. I am preparing a **sixth paper (first-author)** on this work. Thirdly, I wrote and validated a semi-classical cold atom model for **non-inertial state estimation**. An **internal memo (first-author)** will be distributed to APL staff. 
 
 Now, I am entering my senior year in my undergraduate career. See "now" for what I'm currently up to. 
 
